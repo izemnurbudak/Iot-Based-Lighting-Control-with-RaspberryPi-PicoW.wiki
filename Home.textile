@@ -7,6 +7,9 @@
  * Jumper kabloları
  * İnternet erişimi olan bir bilgisayar
 
+**Proje Adımları**
 
-Rasberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Buprojede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir.
+1. Rasberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir.
+2. Rasberry Pi Pico'yu programlamak için bir firmware dosyası (UF2) indirilir.
+
 
