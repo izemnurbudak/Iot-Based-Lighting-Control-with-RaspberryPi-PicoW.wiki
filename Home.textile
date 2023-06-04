@@ -1,4 +1,4 @@
-Welcome to the Iot-Based-Lighting-Control-with-RasberryPi-PicoW wiki!
+!https://thonny.org/!Welcome to the Iot-Based-Lighting-Control-with-RasberryPi-PicoW wiki!
 
 **Proje Öncesi Gerekli Malzemeler**
  * Raspberry Pi Pico W
