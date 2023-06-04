@@ -9,4 +9,4 @@ Welcome to the Iot-Based-Lighting-Control-with-RasberryPi-PicoW wiki!
 
 
 Rasberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Buprojede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir.
-![image](https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/8cb2ef24-2e15-42a7-a11e-d80c0cee6c53)
+
