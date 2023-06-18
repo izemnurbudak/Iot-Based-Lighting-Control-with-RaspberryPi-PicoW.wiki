@@ -97,7 +97,15 @@ Aşağıda Raspberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/e3e0e2ba-2bf6-4a69-b930-fd3a9b988d5e" alt="alt text" width="500" height="400">
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/9a757c25-6c43-4a23-bbae-bbd6d0853351" alt="alt text" width="500" height="400">     
 
-**7.** Kodu Yazın: Bir Python dosyası oluşturun ve code kımında yer alan kodu Raspberry Pi Pico W'ye yazın:
+**7.** Kodu Yazın: Bir Python dosyası oluşturun ve code kımında yer alan kodu Raspberry Pi Pico W'ye yazın: Programın yazılması sırasında ilk önce **Save As-> Raspberry Pi Pico W** seçilmelidir. 
+
+![333](https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RaspberryPi-PicoW/assets/135547532/4f23bfe3-7dfd-430b-8044-a41442d07743)
+
+
+**8.** Program Raspberry'ye atıldığında aşağıdaki gibi Raspberry hafızasında program görünmelidir.
+
+![2222](https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RaspberryPi-PicoW/assets/135547532/7e071256-3d29-4ef3-a035-5234f8748a9a)
+
 
 
 
