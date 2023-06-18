@@ -1,6 +1,16 @@
 # Blynk.cloud Kullanarak IoT Tabanlı Aydınlatma Kontrolü
 
-## **Rasberry Pi Pico W Genel Bakış ve Özellikleri**
+Bu projede Rasberry Pi Pico W donanımı, MicroPython yazılımı ve Blynk.cloud bulut tabanlı ıot programı kullanılarak uzaktan aydınlatma (led) kontrolü projesi gerçekleştirilecektir.
+
+### Proje Şeması
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/e3002fd2-254e-4ecb-ab2a-804759b10b57" alt="alt text" width="500" height="400">
+
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/808477e6-e152-439a-b858-68e80e47e4e8" alt="alt text" width="800" height="300">
+
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/193a3104-b02e-4808-a3cf-965db2309e98" alt="alt text" width="200" height="300">
+
+
+### **Rasberry Pi Pico W Genel Bakış ve Özellikleri**
 
 Raspberry Pi Pico W, Raspberry Pi RP2040 mikrodenetleyici çipine dayalı bir mikrodenetleyici kartıdır. 
 * Kart üzerinde 2MB flash belleğe sahip RP2040 mikrodenetleyici vardır.
@@ -42,6 +52,10 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 **4.** Bağlantıların Yapılması: LED'leri breadboard üzerine bağlayın. LED'in anodu (uzun bacak) pico'nun GPIO pinine, katodu (kısa bacak) ise toprak hattına bağlanmalıdır. Birden fazla LED kullanacaksanız, her bir LED'in ayrı bir GPIO piniyle bağlantısını yapmalısınız.
 
 **5.** Blink.cloud'a Kaydolun: Blynk.cloud'un web sitesine gidin (https://blynk.cloud/dashboard/login) ve bir hesap oluşturun. Hesabınızı doğrulayın ve oturum açın. 
+
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/e3e0e2ba-2bf6-4a69-b930-fd3a9b988d5e" alt="alt text" width="500" height="400">
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/9a757c25-6c43-4a23-bbae-bbd6d0853351" alt="alt text" width="500" height="400">
+
 
 **6.** Blink.cloud'da yeni bir proje oluşturun: Blynk.cloud kontrol paneline gidin ve yeni bir proje oluşturun. Projeye bir ad verin ve proje anahtarını (Project Key) kaydedin. Bu anahtarı, Raspberry Pi Pico W'nin kodunda kullanacağız. Madde 5 ve Madde 6 **Raspberry Pi Pico W'yi Blynk.Cloud İle Entegre Etmenin Faydaları** Başlığı altında detaylı anlatılacaktır.
 
