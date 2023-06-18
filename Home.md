@@ -2,6 +2,8 @@
 
 Bu projede Rasberry Pi Pico W donanımı, MicroPython yazılımı ve Blynk.cloud bulut tabanlı ıot programı kullanılarak uzaktan aydınlatma (led) kontrolü projesi gerçekleştirilecektir.
 
+***
+
 
 ### Proje Şeması
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/e3002fd2-254e-4ecb-ab2a-804759b10b57" alt="alt text" width="500" height="400">
@@ -43,6 +45,7 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 
 
 
+
 ### **Proje Adımları**
 
 **1.** Rasberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir. Açıklamadaki linkten ulaşabilirsiniz. (https://thonny.org/)  ThonnyIde'yi bilgisayarınıza kurduktan sonra ve Rasberry'yi USB ile bilgisayarınıza bağladığınızda Thonny'nin Rasberry'yi görmesi için **RUN -> Configure interpreter -> interpreter** tıklayarak kullanacağınız donanımı(yani bu projede Rasberry) ve bağlı olduğu port'u seçmelisiniz.
@@ -64,6 +67,8 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 
 
 
+
+
   ### **Blynk.Cloud Başlangıç Ayarları**
 
 * Blynk.cloud kontrol paneline gidin ve yeni bir template oluşturun. Bu projedeki template adı _home automationn_'dur. Bağlantı tipi WIFI seçilmelidir. Cihaz tipi ise OTHER seçilmelidir. Aşağıdaki resimlerde gösterilmiştir.
@@ -80,8 +85,12 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/baee1eec-b786-460f-9860-6e460424707a" alt="alt text" width="500" height="400">
 
 
-* Proje anahtarını (Project Key) kaydedin. Bu anahtarı, Raspberry Pi Pico W'nin kodunda kullanacağız.
- <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/26e21c6b-e859-46a9-8ac8-6ec950d64f5c" alt="alt text" width="500" height="400">
+* Proje anahtarını (Project Key) kaydedin. Bu anahtarı, Raspberry Pi Pico W'nin kodunda kullanacağız. "SSID" ve "Password" aşağıda blynk.cloud'da nerede yer alır ve code üzerinde nereye yazılır gösterimiştir.
+
+ <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/d5a15332-c79b-4ba5-9617-f84619bc1a8b" alt="alt text" width="900" height="300">
+
+ <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/92de8df9-031a-4eeb-ad83-5491db360106" alt="alt text" width="500" height="400">
+
 
 * Kontrol paneline gidin ve ‘Web Dashboard’ ı seçin. Aydınlatma kontrolü için bir switch seçin ve gösterilen ayarları gerçekleştirin. 
 
@@ -105,7 +114,6 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 **5.** Blynk.cloud üzerinde toplanan verileri saklayabilir ve analiz edebilirsiniz. Aydınlatma kullanımı, enerji tüketimi gibi verileri takip ederek verimliliği artırabilir ve daha iyi kararlar alabilirsiniz.
 
 **6.** Blynk.cloud, farklı platformlar ve hizmetlerle entegre olabilir. Verileri başka platformlara aktarabilir, hava durumu servisleri veya zamanlayıcılar gibi farklı entegrasyonları kullanabilirsiniz.
-
 
 
 
