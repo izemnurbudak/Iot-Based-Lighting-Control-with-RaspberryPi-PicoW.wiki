@@ -11,7 +11,7 @@ Raspberry Pi Pico W, Raspberry Pi RP2040 mikrodenetleyici çipine dayalı bir mi
   2 × UART, 2 × I2C, 2 × SPI, 16 × PWM channels
   1 × timer with 4 alarms, 1 × real time clock
 * Raspberry Pi Pico W'nin I/O voltajı sabit 3.3V'dur.
-* C/C++ veya MicroPython kullanılarak programlanabilir. Bu projede de en hızlı programlama yolu olduğu için MicroPython kullanılmıştır.
+* C/C++ veya MicroPython kullanılarak programlanabilir.
 
 Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının olduğu görsel yer almaktadır. 
 
@@ -31,8 +31,10 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 
 Pico W flaşın yeniden programlanması, USB kullanılarak yapılabilir (bir yığın depolama aygıtı olarak görünen Pico W'ye bir dosyayı sürükleyip bırakmanız yeterlidir)
 
-1. Rasberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir.
-2. Rasberry Pi Pico'yu programlamak için bir firmware dosyası (UF2) indirilir.
+1. Rasberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir. Açıklamadaki linkten ulaşabilirsiniz. (https://thonny.org/)
+2. Rasberry Pi Pico'yu programlamak için bir firmware dosyası (UF2) gereklidir. Rasberry Pi üreticisinin paylaştığı son sürümü açıklamadaki linkten indirebilirsiniz. (https://micropython.org/download/rp2-pico-w/)
+3. UF2 uzantılı dosya bilgisayara indirildikten sonra Micro USB B kablo aracılığıyla Rasberry Pi Pico W bilgisayara bağlanır. Raspberry Pi Pico W'nizdeki BOOTSEL düğmesine bir kez basılır. Raspberry Pi Pico bilgisayarda harici bir sürücü olarak görülür. Yani bilgisayarınızda 'bilgisayar' ksımında 'cihazlar ve sürücüler' kısmında görünmelidir. Ardından indirdiğiniz üretici yazılım dosyasını dosya yöneticisine sürükleyip bırakın. Raspberry Pi Pico'nuzun bağlantısını kesin. 
+
 
 
 
