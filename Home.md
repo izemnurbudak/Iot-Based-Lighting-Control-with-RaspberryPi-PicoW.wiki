@@ -124,4 +124,10 @@ Aşağıda Raspberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının 
 **6.** Blynk.cloud, farklı platformlar ve hizmetlerle entegre olabilir. Verileri başka platformlara aktarabilir, hava durumu servisleri veya zamanlayıcılar gibi farklı entegrasyonları kullanabilirsiniz.
 
 
+### **Source Code/Program**
+
+Blynk.cloud ve Raspberry Pi Pico W kullanarak LED'i Kontrol Etme kodu, BlynkLib.py ve main.py olarak iki bölüme ayrılmıştır. LED'in kontrolü, MicroPython için Blynk Kitaplığı gerektirir.
+
+**BlynkLib.py**
+Bu kitaplık, Micropython/Python'u destekleyen IoT donanımınız ile Blynk Cloud arasında bağlantı sağlayan bir API sağlar. 
 
