@@ -1,6 +1,6 @@
 # Blynk.cloud Kullanarak IoT Tabanlı Aydınlatma Kontrolü
 
-Bu projede Rasberry Pi Pico W donanımı, MicroPython yazılımı ve Blynk.cloud bulut tabanlı ıot programı kullanılarak uzaktan aydınlatma (led) kontrolü projesi gerçekleştirilecektir.
+Bu projede Raspberry Pi Pico W donanımı, MicroPython yazılımı ve Blynk.cloud bulut tabanlı ıot programı kullanılarak uzaktan aydınlatma (led) kontrolü projesi gerçekleştirilecektir.
 
 ***
 
@@ -14,7 +14,7 @@ Bu projede Rasberry Pi Pico W donanımı, MicroPython yazılımı ve Blynk.cloud
 
 
 
-### **Rasberry Pi Pico W Genel Bakış ve Özellikleri**
+### **Raspberry Pi Pico W Genel Bakış ve Özellikleri**
 
 Raspberry Pi Pico W, Raspberry Pi RP2040 mikrodenetleyici çipine dayalı bir mikrodenetleyici kartıdır. 
 * Kart üzerinde 2MB flash belleğe sahip RP2040 mikrodenetleyici vardır.
@@ -27,7 +27,7 @@ Raspberry Pi Pico W, Raspberry Pi RP2040 mikrodenetleyici çipine dayalı bir mi
 * Raspberry Pi Pico W'nin I/O voltajı sabit 3.3V'dur.
 * C/C++ veya MicroPython kullanılarak programlanabilir.
 
-Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının olduğu görsel yer almaktadır. 
+Aşağıda Raspberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının olduğu görsel yer almaktadır. 
 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/36915330-3e32-46ae-9e0c-d8cb4be99b3c" alt="alt text" width="500" height="400">
 
@@ -48,13 +48,13 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 
 ### **Proje Adımları**
 
-**1.** Rasberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir. Açıklamadaki linkten ulaşabilirsiniz. (https://thonny.org/)  ThonnyIde'yi bilgisayarınıza kurduktan sonra ve Rasberry'yi USB ile bilgisayarınıza bağladığınızda Thonny'nin Rasberry'yi görmesi için **RUN -> Configure interpreter -> interpreter** tıklayarak kullanacağınız donanımı(yani bu projede Rasberry) ve bağlı olduğu port'u seçmelisiniz.
+**1.** Raspberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir. Açıklamadaki linkten ulaşabilirsiniz. (https://thonny.org/)  ThonnyIde'yi bilgisayarınıza kurduktan sonra ve Raspberry'yi USB ile bilgisayarınıza bağladığınızda Thonny'nin Rasberry'yi görmesi için **RUN -> Configure interpreter -> interpreter** tıklayarak kullanacağınız donanımı(yani bu projede Raspberry) ve bağlı olduğu port'u seçmelisiniz.
 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/7d878d7f-b738-4e8c-8d1a-39a607629fb8" alt="alt text" width="500" height="400">
 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/b0a96a6c-cd4b-4760-acd8-1be513e5a6aa" alt="alt text" width="500" height="400">
 
-**2.** Rasberry Pi Pico'yu programlamak için bir firmware dosyası (UF2) gereklidir. Rasberry Pi üreticisinin paylaştığı son sürümü açıklamadaki linkten indirebilirsiniz. (https://micropython.org/download/rp2-pico-w/)
+**2.** Raspberry Pi Pico'yu programlamak için bir firmware dosyası (UF2) gereklidir. Raspberry Pi üreticisinin paylaştığı son sürümü açıklamadaki linkten indirebilirsiniz. (https://micropython.org/download/rp2-pico-w/)
 
 **3.** UF2 uzantılı dosya bilgisayara indirildikten sonra Micro USB B kablo aracılığıyla Rasberry Pi Pico W bilgisayara bağlanır. Raspberry Pi Pico W'nizdeki BOOTSEL düğmesine bir kez basılır. Raspberry Pi Pico bilgisayarda harici bir sürücü olarak görülür. Yani bilgisayarınızda 'bilgisayar' ksımında 'cihazlar ve sürücüler' kısmında görünmelidir. Ardından indirdiğiniz üretici yazılım dosyasını dosya yöneticisine sürükleyip bırakın. Raspberry Pi Pico'nuzun bağlantısını kesin. 
 
