@@ -2,12 +2,14 @@
 
 Bu projede Rasberry Pi Pico W donanımı, MicroPython yazılımı ve Blynk.cloud bulut tabanlı ıot programı kullanılarak uzaktan aydınlatma (led) kontrolü projesi gerçekleştirilecektir.
 
+
 ### Proje Şeması
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/e3002fd2-254e-4ecb-ab2a-804759b10b57" alt="alt text" width="500" height="400">
 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/808477e6-e152-439a-b858-68e80e47e4e8" alt="alt text" width="800" height="300">
 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/193a3104-b02e-4808-a3cf-965db2309e98" alt="alt text" width="200" height="300">
+
 
 
 ### **Rasberry Pi Pico W Genel Bakış ve Özellikleri**
@@ -30,12 +32,16 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/cbdd3856-0a8f-4090-a29e-1ef942986bfa" alt="alt text" width="500" height="400">
 
 
+
+
 ### **Proje Öncesi Gerekli Malzemeler**
  * Raspberry Pi Pico W
  * LED'ler (aydınlatmayı kontrol etmek için)
  * Breadboard
  * Jumper kabloları
  * İnternet erişimi olan bir bilgisayar
+
+
 
 ### **Proje Adımları**
 
@@ -53,16 +59,41 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 
 **5.** Blink.cloud'a Kaydolun: Blynk.cloud'un web sitesine gidin (https://blynk.cloud/dashboard/login) ve bir hesap oluşturun. Hesabınızı doğrulayın ve oturum açın. 
 
+**6.** Blink.cloud'da yeni bir proje oluşturun. Madde 5 ve Madde 6 **Blynk.Cloud** Başlığı altında detaylı anlatılacaktır.
+
+
+
+
+  ### **Blynk.Cloud Başlangıç Ayarları**
+
+* Blynk.cloud kontrol paneline gidin ve yeni bir template oluşturun. Bu projedeki template adı _home automationn_'dur. Bağlantı tipi WIFI seçilmelidir. Cihaz tipi ise OTHER seçilmelidir. Aşağıdaki resimlerde gösterilmiştir.
+
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/00860424-054b-4fda-bd45-62bb4769738d" alt="alt text" width="500" height="400">
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/15a01aea-8638-4227-adb4-e1a188c69424" alt="alt text" width="500" height="400">
+
+
+
+* Yeni cihazı seçin. Cihazınıza isim verin.
+
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/ddc08bbb-808e-4509-a089-b75dc822cc97" alt="alt text" width="500" height="400">
+
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/baee1eec-b786-460f-9860-6e460424707a" alt="alt text" width="500" height="400">
+
+
+* Proje anahtarını (Project Key) kaydedin. Bu anahtarı, Raspberry Pi Pico W'nin kodunda kullanacağız.
+ <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/26e21c6b-e859-46a9-8ac8-6ec950d64f5c" alt="alt text" width="500" height="400">
+
+* Kontrol paneline gidin ve ‘Web Dashboard’ ı seçin. Aydınlatma kontrolü için bir switch seçin ve gösterilen ayarları gerçekleştirin. 
+
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/e3e0e2ba-2bf6-4a69-b930-fd3a9b988d5e" alt="alt text" width="500" height="400">
-<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/9a757c25-6c43-4a23-bbae-bbd6d0853351" alt="alt text" width="500" height="400">
-
-
-**6.** Blink.cloud'da yeni bir proje oluşturun: Blynk.cloud kontrol paneline gidin ve yeni bir proje oluşturun. Projeye bir ad verin ve proje anahtarını (Project Key) kaydedin. Bu anahtarı, Raspberry Pi Pico W'nin kodunda kullanacağız. Madde 5 ve Madde 6 **Raspberry Pi Pico W'yi Blynk.Cloud İle Entegre Etmenin Faydaları** Başlığı altında detaylı anlatılacaktır.
+<img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/9a757c25-6c43-4a23-bbae-bbd6d0853351" alt="alt text" width="500" height="400">     
 
 **7.** Kodu Yazın: Bir Python dosyası oluşturun ve code kımında yer alan kodu Raspberry Pi Pico W'ye yazın:
 
 
+
 ### **Raspberry Pi Pico W'yi Blynk.Cloud İle Entegre Etmenin Faydaları**
+
 **1.** Blynk.cloud, bulut tabanlı bir IoT platformudur. Raspberry Pi Pico W'yi Blynk.cloud'a entegre ederek, aydınlatma kontrolünü buluttan sağlayabilirsiniz. Bu sayede, internet bağlantısı olan herhangi bir cihazdan aydınlatmayı uzaktan kontrol edebilirsiniz. Bu cihaz bilgisayar veya cep telefonu olabilir.
 
 **2.** Blynk.cloud'un kullanımı oldukça basittir. Kolay bir arayüze sahip olduğu için projelerinizi hızlı bir şekilde yapılandırabilirsiniz. Projenizin anahtarını alarak, Raspberry Pi Pico W'nin Blynk.cloud ile iletişim kurmasını sağlayabilirsiniz.
