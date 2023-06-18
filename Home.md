@@ -29,12 +29,13 @@ Aşağıda Rasberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının o
 
 **Proje Adımları**
 
-Pico W flaşın yeniden programlanması, USB kullanılarak yapılabilir (bir yığın depolama aygıtı olarak görünen Pico W'ye bir dosyayı sürükleyip bırakmanız yeterlidir)
-
 1. Rasberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir. Açıklamadaki linkten ulaşabilirsiniz. (https://thonny.org/)
 2. Rasberry Pi Pico'yu programlamak için bir firmware dosyası (UF2) gereklidir. Rasberry Pi üreticisinin paylaştığı son sürümü açıklamadaki linkten indirebilirsiniz. (https://micropython.org/download/rp2-pico-w/)
 3. UF2 uzantılı dosya bilgisayara indirildikten sonra Micro USB B kablo aracılığıyla Rasberry Pi Pico W bilgisayara bağlanır. Raspberry Pi Pico W'nizdeki BOOTSEL düğmesine bir kez basılır. Raspberry Pi Pico bilgisayarda harici bir sürücü olarak görülür. Yani bilgisayarınızda 'bilgisayar' ksımında 'cihazlar ve sürücüler' kısmında görünmelidir. Ardından indirdiğiniz üretici yazılım dosyasını dosya yöneticisine sürükleyip bırakın. Raspberry Pi Pico'nuzun bağlantısını kesin. 
-
+4.Bağlantıların Yapılması: LED'leri breadboard üzerine bağlayın. LED'in anodu (uzun bacak) pico'nun GPIO pinine, katodu (kısa bacak) ise toprak hattına bağlanmalıdır. Birden fazla LED kullanacaksanız, her bir LED'in ayrı bir GPIO piniyle bağlantısını yapmalısınız.
+5.Blink.cloud'a Kaydolun: Blynk.cloud'un web sitesine gidin (https://blynk.cloud/dashboard/login) ve bir hesap oluşturun. Hesabınızı doğrulayın ve oturum açın. 
+6.Blink.cloud'da yeni bir proje oluşturun: Blynk.cloud kontrol paneline gidin ve yeni bir proje oluşturun. Projeye bir ad verin ve proje anahtarını (Project Key) kaydedin. Bu anahtarı, Raspberry Pi Pico W'nin kodunda kullanacağız.
+7.Kodu Yazın: Bir Python dosyası oluşturun ve code kımında yer alan kodu Raspberry Pi Pico W'ye yazın:
 
 
 
