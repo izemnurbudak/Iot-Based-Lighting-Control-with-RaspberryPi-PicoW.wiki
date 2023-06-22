@@ -2,10 +2,17 @@
 
 Bu projede Raspberry Pi Pico W donanımı, MicroPython yazılımı ve Blynk.cloud bulut tabanlı ıot programı kullanılarak uzaktan aydınlatma (led) kontrolü projesi gerçekleştirilecektir.
 
+
 ***
 
 
 ### Proje Şeması
+
+Aşağıda projenin şeması ve sırasıyla izlenen yollar adım adım anlatılmıştır. Bu adımlar takip edilerek sıfırdan proje oluşturulabilmektedir.
+
+Not: Proje detaylarında aşağıda anlatılacağı üzere pin gerilimleri 3V3'dür. Proje denemeleri sırasında harici lede direnç bağlanmadan led bağlanırsa led bozulacaktır. Bu projeyi yaparken benim de denediğim gibi dahili led kod üzerinde ayarlanarak çalışma gerçekleştirilebilir. Bu projede harici led kullanılmıştır.
+
+
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/e3002fd2-254e-4ecb-ab2a-804759b10b57" alt="alt text" width="500" height="400">
 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/808477e6-e152-439a-b858-68e80e47e4e8" alt="alt text" width="800" height="300">
@@ -48,15 +55,17 @@ Aşağıda Raspberry Pi Pico W'nin ön/arka görseli ve pin açıklamalarının 
 
 ### **Proje Adımları**
 
-**1.** Raspberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir. Açıklamadaki linkten ulaşabilirsiniz. (https://thonny.org/)  ThonnyIde'yi bilgisayarınıza kurduktan sonra ve Raspberry'yi USB ile bilgisayarınıza bağladığınızda Thonny'nin Rasberry'yi görmesi için **RUN -> Configure interpreter -> interpreter** tıklayarak kullanacağınız donanımı(yani bu projede Raspberry) ve bağlı olduğu port'u seçmelisiniz.
+**1.** Raspberry Pi Pico'yu programlamak için bir firmware dosyası (UF2) gereklidir. Raspberry Pi üreticisinin paylaştığı son sürümü açıklamadaki linkten indirebilirsiniz. (https://micropython.org/download/rp2-pico-w/)
+
+**2.** UF2 uzantılı dosya bilgisayara indirildikten sonra Micro USB B kablo aracılığıyla Rasberry Pi Pico W bilgisayara bağlanır. Raspberry Pi Pico W'nizdeki BOOTSEL düğmesine bir kez basılır. Raspberry Pi Pico bilgisayarda harici bir sürücü olarak görülür. Yani bilgisayarınızda 'bilgisayar' kısmında 'cihazlar ve sürücüler' kısmında görünmelidir. Ardından indirdiğiniz üretici yazılım dosyasını dosya yöneticisine sürükleyip bırakın. Raspberry Pi Pico'nuzun bağlantısını kesin. 
+
+**3.** Raspberry Pi Pico, C++ veya MicroPhyton ile programlanabilmektedir. Bu projede MicroPhyton ile programlanacaktır. Bunun için ThonnyIde indirilir. Açıklamadaki linkten ulaşabilirsiniz. (https://thonny.org/)  ThonnyIde'yi bilgisayarınıza kurduktan sonra ve Raspberry'yi USB ile bilgisayarınıza bağladığınızda Thonny'nin Rasberry'yi görmesi için **RUN -> Configure interpreter -> interpreter** tıklayarak kullanacağınız donanımı(yani bu projede Raspberry) ve bağlı olduğu port'u seçmelisiniz.
+
 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/7d878d7f-b738-4e8c-8d1a-39a607629fb8" alt="alt text" width="500" height="400">
 
 <img src="https://github.com/izemnurbudak/Iot-Based-Lighting-Control-with-RasberryPi-PicoW/assets/135547532/b0a96a6c-cd4b-4760-acd8-1be513e5a6aa" alt="alt text" width="500" height="400">
 
-**2.** Raspberry Pi Pico'yu programlamak için bir firmware dosyası (UF2) gereklidir. Raspberry Pi üreticisinin paylaştığı son sürümü açıklamadaki linkten indirebilirsiniz. (https://micropython.org/download/rp2-pico-w/)
-
-**3.** UF2 uzantılı dosya bilgisayara indirildikten sonra Micro USB B kablo aracılığıyla Rasberry Pi Pico W bilgisayara bağlanır. Raspberry Pi Pico W'nizdeki BOOTSEL düğmesine bir kez basılır. Raspberry Pi Pico bilgisayarda harici bir sürücü olarak görülür. Yani bilgisayarınızda 'bilgisayar' ksımında 'cihazlar ve sürücüler' kısmında görünmelidir. Ardından indirdiğiniz üretici yazılım dosyasını dosya yöneticisine sürükleyip bırakın. Raspberry Pi Pico'nuzun bağlantısını kesin. 
 
 **4.** Bağlantıların Yapılması: LED'leri breadboard üzerine bağlayın. LED'in anodu (uzun bacak) pico'nun GPIO pinine, katodu (kısa bacak) ise toprak hattına bağlanmalıdır. Birden fazla LED kullanacaksanız, her bir LED'in ayrı bir GPIO piniyle bağlantısını yapmalısınız.
 
